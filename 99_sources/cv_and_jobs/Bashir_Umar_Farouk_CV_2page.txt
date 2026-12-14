@@ -1,0 +1,96 @@
+                                    Bashir Umar Farouk
+                             Coventry, UK | 07547 652832 | ufbash@gmail.com
+                          linkedin.com/in/umar-farouk-bashir | github.com/ufbash
+
+PROFESSIONAL SUMMARY
+MSc Financial Technology candidate at the University of Warwick (on track for Distinction) and First
+Class Honours Economics, Finance and Banking graduate, currently delivering a live Goldman Sachs
+agentic-AI industry project alongside running a cross-border trade business across the US, Europe, and
+Nigeria.
+EDUCATION & QUALIFICATIONS
+University of Warwick — Coventry, UK                              September 2025 — September 2026
+MSc Financial Technology
+ • On track for Distinction (70%+)
+ • Core modules: Programming and Big Data Analytics, Algorithmic Trading and Robo-Advising,
+   Generative AI & AI Applications
+ • Applied Python and SQL across financial modelling, algorithmic trading simulation, and machine-
+   learning-based market prediction projects
+University of Portsmouth — Portsmouth, UK                                   September 2022 — July 2025
+BSc (Hons) Economics, Finance and Banking
+ • First Class Honours (1st)
+ • Dissertation (First Class): “How Did the 2008 Financial Crisis Impact Income Inequality in the USA”
+    — applied econometric analysis to post-crisis distributional outcomes; examined regulatory
+    response, credit-market dynamics, and labour-market data
+ • Coursework: Macroeconomics, Statistics for Economics, Banking & Finance, Econometrics
+WORK & LEADERSHIP EXPERIENCE
+Focal Systems (via Indeed Flex) — Coventry, UK                                         2026 — Present
+Production Operative (Assembly) — retail computer-vision AI company
+ • Assemble and test power units for AI shelf-scanning camera systems deployed across major UK
+    grocery retailers, working to precision quality standards and daily output targets
+ • Trusted with additional responsibilities beyond core assembly, including warehouse logistics
+    support
+Caplimo Limited — Lagos, Nigeria / Remote                                                     2021 — Present
+Co-founder, Operations & Strategy
+ • Sourced and delivered $290,000+ in cumulative transactions across 28 vehicle projects via client
+    referrals, dealer network partnerships, and a data-driven Copart bidding strategy benchmarked
+    against historical sales analysis: 7 international imports, 12 bespoke facelifts, 9 full restorations
+ • Lead end-to-end international trade operations on 2-week deal cycles: USD/EUR/NGN FX
+    management, US export sales-tax exemption filings (Kansas ST-8B) for refund recovery, Nigerian
+    customs duty optimisation, and shipping logistics
+ • Established supplier and broker networks across the US, Germany, and UAE through market
+    research, cold outreach, and referral chains; negotiated pricing by benchmarking competitor listings
+    and specification gaps
+ • Architected AutoData Alpha System — proprietary trade-operations platform integrating Supabase,
+    Python, Gemini AI, and a custom Chrome browser extension for inventory tracking, market velocity
+    analysis, and competitive intelligence automation
+Uninn Infinity (Mezzino) — Coventry, UK                                 September 2025 — Present
+Residential Coordinator
+ • Engaged 100+ prospective tenants via internal CRM, supporting outreach and lead conversion
+Maslaha Humanitarian Foundation — Nigeria                                 December 2025 — Present
+Treasurer (Volunteer / Part-time)
+ • Oversee financial stewardship, donor compliance, expenditure controls, and Board reporting
+ • Authored the foundation's strategic master plan and operating programme, establishing its
+   governance structure
+ • Support the Executive Secretary on board minutes, governance documentation, and digital
+   infrastructure
+Layer3NG — Black Sentry Department — Abuja, Nigeria                                    Summer 2021
+Summer Intern, Data Analytics & Cybersecurity
+ • Supported the data analytics team with dataset cleaning, transformation, and SQL queries
+ • Shadowed Security Operations Centre (SOC) workflows including real-time threat monitoring
+SELECTED PROJECTS
+Goldman Sachs Asset Management — Real Estate Market Intelligence                      Jun 2026 — Present
+Live industry project for the GS Real Estate team via Warwick's FinTech in Practice programme
+  • Selected to design an agentic AI platform structuring unstructured public data to screen global cities
+    and submarkets for investment attractiveness
+  • Architecting multi-agent ingestion, extraction, and normalisation pipelines harmonising multilingual
+    open data into comparable city scorecards with citation traceability
+  • Present progress directly to Goldman Sachs stakeholders, including an Advisory Director on the Real
+    Estate Investment Committee
+AutoData Alpha System                                                                  2025 — Present
+Proprietary trade-operations and market intelligence platform
+ • Designed 5-phase architecture: ingestion engine with SHA256 fingerprinting for duplicate detection,
+    Supabase relational ledger, lifecycle/decay modelling, and a Market Velocity Index
+ • Engineered Chrome browser extension scraping live auction data from Copart, IAAI, and bid.cars
+    into Supabase with fingerprint deduplication
+ • Implemented Data Detox pipeline normalising raw listing strings into structured columns for
+    downstream analytics
+ • Built Lifecycle & Decay Model anchored on a 4-step Status State Machine, paired with a Historical
+    Median Calculator for pricing benchmarks and inventory valuation
+ • Stack: Python, JavaScript, SQL, Supabase, Gemini API, Chrome Extension APIs, Apple Shortcuts
+TECHNICAL SKILLS
+ • Programming & Data: Python (pandas, scikit-learn, requests), SQL, JavaScript, Supabase, Chrome
+   Extension APIs, Apple Shortcuts
+ • Financial Skills: Financial modelling, financial statement analysis, valuation fundamentals,
+   econometric analysis, market research, due diligence support
+ • AI / ML Tools: Gemini API, scikit-learn workflows, prompt engineering
+ • Visualisation & Office: Microsoft Excel (advanced), PowerPoint, Tableau, Power BI
+CERTIFICATIONS & PROFESSIONAL DEVELOPMENT
+ • Bloomberg Market Concepts (BMC) — Completed 2026
+ • CFA Level 1 — Registered, sitting planned 2026
+ • IBM Mentorship Programme — 2023–2024: year-long 1:1 mentorship under Stuart Kent, UKI &
+   EMEA Profession Leader at IBM, focused on professional development, career strategy, and
+   employability
+EXTRA-CURRICULAR EXPERIENCE
+ • Vice President, Polo Society & Treasurer, Sudanese Society — Portsmouth (2023–2025)
+Languages: English (Native) | Hausa (Native) | Japanese (Conversational) | Arabic (Advanced)
+
