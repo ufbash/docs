@@ -3,7 +3,7 @@ Each gap is ranked by how likely it is to cost marks tomorrow. ✅ = fixed in v3
 
 ## Tier 1: likely to come up, and not yet properly prepared
 1. ✅ **Company and role depth.** The v2 script had none of it. Now in `01_script/v3/K_company_and_role.md`: what AlphaSights does, how it makes money, clients, PE, conflicts of interest, BREAD, the four responsibilities, a typical day, the three misconceptions, the career path, products (**surveys**), AI, competitors, the region and news, the Dubai office, your first 3 months.
-2. ⏳ **Arabic.** This is the Arabic-speaker role, and part of the interview may switch to Arabic. We've never written your Arabic introduction or "why AlphaSights" in Arabic, and we've never practised it. → `01_script/v3/M_arabic.md`
+2. ✅ **Arabic.** This is the Arabic-speaker role, and part of the interview may switch to Arabic. We've never written your Arabic introduction or "why AlphaSights" in Arabic, and we've never practised it. → `01_script/v3/M_arabic.md`
 3. ✅ **The method section** (on-the-spot expert question, value chain, mock call) isn't in v2. It exists in the old cards and docs but needs one deep, drillable section, with practice industries for the MEA region. → `01_script/v3/L_method.md`
 4. ⏳ **"Why?" follow-up chains.** Nikoloz drills every decision with "why?" (Reddit candidate); Angel's weaknesses and hire/don't-hire answers were each drilled with "why?". v2 has the first-level answer only. Each key answer needs a second- and third-level "why".
 5. ⏳ **Strengths and other answers are one-liners.** Each strength needs a proof story, a number and a link to the role.

@@ -1,5 +1,5 @@
 # PROGRESS: where work stands (read this first)
-*Last updated: Tue 15 Dec 2026, morning.*
+*Last updated: Tue 15 Dec 2026, ~09:40. Parts K, L and M are done; next is A–D.*
 
 ## Repo layout
 | Folder | What's in it | Status |
@@ -7,8 +7,8 @@
 | `01_script/Final_Answer_Script_v2.md` | The v2 script Bashir reviewed on 14 Dec (personal answers only) | Done (kept as the baseline) |
 | `01_script/v3/K_company_and_role.md` | Company and role in depth: 17 cards with spoken answers and the facts behind them | ✅ Done |
 | `01_script/v3/L_method.md` | Expert question, value chain, mock call, 9 practice questions | ✅ Done |
-| `01_script/v3/M_arabic.md` | Arabic intro, why AlphaSights, why Dubai, the mock call in Arabic | ⏳ Next |
-| `01_script/v3/A-D_personal_deep.md` | Intros and decisions with "why?" chains; Caplimo numbers precision | ⏳ To do |
+| `01_script/v3/M_arabic.md` | Arabic intro, why AlphaSights, why Dubai, Arabic level, 5 years, the mock call in Arabic, recovery phrases, vocabulary | ✅ Done |
+| `01_script/v3/A-D_personal_deep.md` | Intros and decisions with "why?" chains; Caplimo numbers precision | ⏳ Next |
 | `01_script/v3/E-F_stories_deep.md` | Values and behavioural answers, deepened, plus the new stories (teamwork, negotiation, disagreement…) | ⏳ To do |
 | `01_script/v3/G-J_personal_interviewers_rules.md` | Hobbies and books, interviewer playbook, never-say list, consistency matrix | ⏳ To do |
 | `02_chat_archive/` | Turn-by-turn archive of the whole chat (Bashir's words verbatim) | ⚠️ **Partial.** Stopped when the usage limit hit on 14 Dec: turns 0–4, 31–36, 61–67 and 91–99 are written. **Resume:** 5–30, 37–60, 68–90, 100–end. |
