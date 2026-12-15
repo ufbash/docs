@@ -28,7 +28,8 @@
 
 ### What he says about himself
 - LinkedIn "About": building **high-performance teams**; helping people **grow and take ownership**.
-- **Probably the "Kai" in AlphaSights' careers video** (INFERRED, not confirmed):
+- ⚠️ **Correction, 15 Dec:** the Associate Interview Guide (page 5) shows the day-in-the-life video is of **"Kai Schwaeg[…]", an Associate in the LONDON office**, not Kai Schewe. The quotes below most likely belong to that London Associate. **Never quote them to Kai Schewe as his.**
+- *(Earlier, now doubtful)* "Probably the Kai in AlphaSights' careers video":
   - "Playing competitive sports while growing up in Germany and the U.S. taught me to bring my A-game."
   - "I spend a lot of the day on the phone speaking to senior executives… I really have to be on top of my game with multitasking… I love taking ownership, owning my business goals and delivering results."
 - **No public posts on AI were found.**

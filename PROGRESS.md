@@ -1,0 +1,27 @@
+# PROGRESS: where work stands (read this first)
+*Last updated: Tue 15 Dec 2026, morning.*
+
+## Repo layout
+| Folder | What's in it | Status |
+|---|---|---|
+| `01_script/Final_Answer_Script_v2.md` | The v2 script Bashir reviewed on 14 Dec (personal answers only) | Done (kept as the baseline) |
+| `01_script/v3/K_company_and_role.md` | Company and role in depth: 17 cards with spoken answers and the facts behind them | ✅ Done |
+| `01_script/v3/L_method.md` | Expert question, value chain, mock call, practice industries | ⏳ Next |
+| `01_script/v3/M_arabic.md` | Arabic intro, why AlphaSights, why Dubai, the mock call in Arabic | ⏳ To do |
+| `01_script/v3/A-D_personal_deep.md` | Intros and decisions with "why?" chains; Caplimo numbers precision | ⏳ To do |
+| `01_script/v3/E-F_stories_deep.md` | Values and behavioural answers, deepened, plus the new stories (teamwork, negotiation, disagreement…) | ⏳ To do |
+| `01_script/v3/G-J_personal_interviewers_rules.md` | Hobbies and books, interviewer playbook, never-say list, consistency matrix | ⏳ To do |
+| `02_chat_archive/` | Turn-by-turn archive of the whole chat (Bashir's words verbatim) | ⚠️ **Partial.** Stopped when the usage limit hit on 14 Dec: turns 0–4, 31–36, 61–67 and 91–99 are written. **Resume:** 5–30, 37–60, 68–90, 100–end. |
+| `03_knowledge_base/people/interviewers_research.md` | The Kai and Nikoloz research, plus the other people in the process | ✅ Done (Kai video correction added) |
+| `04_reviews/critic_review_2026-12-14.md` | The critic's card-by-card review, with Bashir's corrections at the top | ✅ Done |
+| `99_sources/` | Project docs, the Aramide transcript, the Interview Guide (PDF plus full transcription), CV, Tesco JD, past candidates' packs, Reddit screenshots | ✅ Copied. Screenshot transcription is **partial** (2 of 18 images); the Guide transcription is complete. |
+| `MISSED.md` | Gap analysis: what we haven't covered yet | ✅ Done |
+
+## Missing source
+- **The Angel transcript** (`e5319a4c-meeting_transcript_with_angel.md`) is no longer in the session uploads. Her intel survives in the project docs, but Bashir should re-attach the file if he has it.
+
+## GitHub
+- Bashir needs to create an **empty private repo `ufbash/alphasights-final-prep`** (this session can't create repos). Once it exists: add_repo (push), add the remote, `git push -u origin main`.
+
+## Order of the remaining work (by interview value)
+1. L, method → 2. M, Arabic → 3. A–D deep → 4. E–F deep → 5. G–J → 6. finish the chat archive → 7. the focused study version (only when Bashir says so).
