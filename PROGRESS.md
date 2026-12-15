@@ -21,7 +21,7 @@
 - **The Angel transcript** (`e5319a4c-meeting_transcript_with_angel.md`) is no longer in the session uploads. Her intel survives in the project docs, but Bashir should re-attach the file if he has it.
 
 ## GitHub
-- Bashir needs to create an **empty private repo `ufbash/alphasights-final-prep`** (this session can't create repos). Once it exists: add_repo (push), add the remote, `git push -u origin main`.
+- ✅ Pushed to **https://github.com/ufbash/alphasights-final-prep** (private) on 15 Dec. The Claude GitHub App is installed for this repo only.
 
 ## Order of the remaining work (by interview value)
 1. L, method → 2. M, Arabic → 3. A–D deep → 4. E–F deep → 5. G–J → 6. finish the chat archive → 7. the focused study version (only when Bashir says so).
