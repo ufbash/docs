@@ -216,5 +216,20 @@
 **Spoken answer:**
 > "Three things stand out. Responsibility early: Associates, not senior managers, deal with clients from day one, and you own a target from the start. A promote-from-within path: both of the senior people in Dubai started as Associates. And the support around the pace: twice-daily board meetings, manager check-ins and technology that automates the manual work, so the intensity is structured."
 
+## K18. "Where do you see this industry heading in the next five years?" *(an example question for AlphaSights senior-management finals, Reddit r/expertnetworks, IMG_3540)*
+**Spoken answer:**
+> "Three shifts. First, AI takes the volume: transcript libraries, AI interviewers and synthesis tools like AlphaGPT will answer the common questions cheaply, so the human-call business moves towards niche, high-stakes questions where finding and vetting the exact right person is the whole value. Second, clients go direct: private equity and corporates increasingly come to expert networks themselves rather than through consultancies, which shifts the client mix, and that's visible in the Gulf with the Saudi consulting slowdown. Third, more formats: surveys, AI-guided interviews and data products alongside calls, so the network becomes a knowledge platform, not just a call scheduler. The winners will be the firms that combine speed and technology with the best human vetting, which is AlphaSights' pitch."
+
+**Then turn it into a two-way conversation:** "How do you see it from the Dubai seat?" Per the same Reddit comment, senior leaders notice when the interview feels like a conversation rather than an interrogation.
+
+## K19. "How would you build relationships with experts?" *(from an expert's comment on Reddit, IMG_3544–3545)*
+**Spoken answer:**
+> "Treat it as a relationship, not a transaction. Experts get hundreds of invites a year, so the Associates they remember are the ones who make it easy and personal. I'd put the project overview and the client's questions in the calendar invite, tell them quickly if a project doesn't go ahead, and own it if I make a mistake. I'd also spend a minute on a screening call asking how they are, and follow up when a client was pleased. That's how you get a fast yes the next time you need someone at short notice."
+
+**The facts behind it:**
+- An active expert receives hundreds of project invites a year, applies to about a third and lands about a third of those.
+- Experts value Associates who send a personal note instead of automated messages, help with compliance or rate questions, and touch base occasionally.
+- From a four-year expert-network Associate (IMG_3534–3535): the role is one of the fastest ways to build a professional network across PE, VC and consulting; keep experts informed; and put context in the invite.
+
 ---
 *K-part status: complete. Next parts to deepen: L (method), A–D (personal), E–F (stories), G–J (personal, interviewers, rules). See `PROGRESS.md`.*
