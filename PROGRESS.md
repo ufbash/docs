@@ -1,5 +1,5 @@
 # PROGRESS: where work stands (read this first)
-*Last updated: Tue 15 Dec 2026, ~09:55. Parts K, L, M and A–D are done; next is E–F.*
+*Last updated: Tue 15 Dec 2026, ~10:10. K, L, M, A–D and E–F are done; next is G–J, then the chat archive.*
 
 ## Repo layout
 | Folder | What's in it | Status |
@@ -9,8 +9,8 @@
 | `01_script/v3/L_method.md` | Expert question, value chain, mock call, 9 practice questions | ✅ Done |
 | `01_script/v3/M_arabic.md` | Arabic intro, why AlphaSights, why Dubai, Arabic level, 5 years, the mock call in Arabic, recovery phrases, vocabulary | ✅ Done |
 | `01_script/v3/A-D_personal_deep.md` | Intros and decisions with "why?" chains; Caplimo numbers precision; deal mechanics | ✅ Done (open ❓ items listed at the end of the file) |
-| `01_script/v3/E-F_stories_deep.md` | Values and behavioural answers, deepened, plus the new stories (teamwork, negotiation, disagreement…) | ⏳ Next |
-| `01_script/v3/G-J_personal_interviewers_rules.md` | Hobbies and books, interviewer playbook, never-say list, consistency matrix | ⏳ To do |
+| `01_script/v3/E-F_stories_deep.md` | 5 values (main and backup stories) plus 31 behavioural and tough questions with "why?" chains, the ethics probe on the $400, and deep strengths | ✅ Done |
+| `01_script/v3/G-J_personal_interviewers_rules.md` | Hobbies and books, interviewer playbook, never-say list, consistency matrix | ⏳ Next |
 | `02_chat_archive/` | Turn-by-turn archive of the whole chat (Bashir's words verbatim) | ⚠️ **Partial.** Stopped when the usage limit hit on 14 Dec: turns 0–4, 31–36, 61–67 and 91–99 are written. **Resume:** 5–30, 37–60, 68–90, 100–end. |
 | `03_knowledge_base/people/interviewers_research.md` | The Kai and Nikoloz research, plus the other people in the process | ✅ Done (Kai video correction added) |
 | `04_reviews/critic_review_2026-12-14.md` | The critic's card-by-card review, with Bashir's corrections at the top | ✅ Done |
