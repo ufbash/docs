@@ -1,5 +1,5 @@
 # PROGRESS: where work stands (read this first)
-*Last updated: Tue 15 Dec 2026, ~10:20. All v3 parts (K, L, M, A–D, E–F, G–J) are done. Remaining: the chat archive (partial), screenshot transcription (2 of 18), the GitHub push, and the focused version (only when Bashir asks).
+*Last updated: Tue 15 Dec 2026, ~10:20. All v3 parts (K, L, M, A–D, E–F, G–J) are done. Remaining: the chat archive (partial), the GitHub push, and the focused version (only when Bashir asks).
 
 ## Repo layout
 | Folder | What's in it | Status |
@@ -14,7 +14,7 @@
 | `02_chat_archive/` | Turn-by-turn archive of the whole chat (Bashir's words verbatim) | ⚠️ **Partial.** Stopped when the usage limit hit on 14 Dec: turns 0–4, 31–36, 61–67 and 91–99 are written. **Resume:** 5–30, 37–60, 68–90, 100–end. |
 | `03_knowledge_base/people/interviewers_research.md` | The Kai and Nikoloz research, plus the other people in the process | ✅ Done (Kai video correction added) |
 | `04_reviews/critic_review_2026-12-14.md` | The critic's card-by-card review, with Bashir's corrections at the top | ✅ Done |
-| `99_sources/` | Project docs, the Aramide transcript, the Interview Guide (PDF plus full transcription), CV, Tesco JD, past candidates' packs, Reddit screenshots | ✅ Copied. Screenshot transcription is **partial** (2 of 18 images); the Guide transcription is complete. |
+| `99_sources/` | Project docs, the Aramide transcript, the Interview Guide (PDF plus full transcription), CV, Tesco JD, past candidates' packs, Reddit screenshots | ✅ Copied. Screenshot transcription is complete (18 of 18; a few comments were unreadable behind overlays); the Guide transcription is complete. |
 | `MISSED.md` | Gap analysis: what we haven't covered yet | ✅ Done |
 
 ## Missing source
