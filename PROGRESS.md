@@ -25,3 +25,36 @@
 
 ## Order of the remaining work (by interview value)
 1. L, method → 2. M, Arabic → 3. A–D deep → 4. E–F deep → 5. G–J → 6. finish the chat archive → 7. the focused study version (only when Bashir says so).
+
+---
+
+## Status update: Thu 17 Dec 2026, evening (interview Fri 18 Dec, 09:00 UK, with Kai Schewe)
+**Read in this order:**
+1. `06_updates/2026-12-17_post_mock_updates.md`. It overrides v3 where they conflict. It has the mock feedback, the fixed intro, the rate line, the PhD rule, the AlphaGPT research, the Kai questions, the 12-sports answer, the new drive/adaptability/humility/AI stories, and how Bashir's 17 Dec notes were integrated.
+2. `07_recall_studio/Kai_Final_Knowledge_Pack.md`. **The current master answer bank:** 67 questions with full reference answers and key points, plus the Kai persona and strict guidelines. Upload it to Recall Studio.
+3. `07_recall_studio/Mock_Calls_Roleplay.md`: the expert call and the client call, with model lines, objection banks, checklists and AI role-play prompts.
+4. `07_recall_studio/README.md`: the Recall Studio setup and the pre-interview coach prompt.
+
+**Other folders added since 15 Dec:**
+- `05_mock/Mock_Interview_Kit.md`: the interviewer brief used for mock 1 (also in the project as claude/Mock_Interview_Kit.md).
+- `02_chat_archive/mock1_nikoloz_style_2026-12-15.md`: the full mock 1 transcript and feedback.
+- `02_chat_archive/turns_141-end.md`: this chat from 15 Dec onwards.
+
+**Quizlet sets (current):**
+- Full answers, set 1: My Story, Values & Tough Questions (40 cards): https://quizlet.com/gb/1249138383/
+- Full answers, set 2: Company, Role, Method & Kai (26 cards): https://quizlet.com/gb/1249138585/
+- Anchors only (55 cards), for a 2-minute look before joining: https://quizlet.com/gb/1249119731/
+- *(Older 14 Dec sets are superseded.)*
+
+**Mock 1 result (15 Dec, Nikoloz style): borderline.**
+- **Strong:** the school story (after-school accounting lessons), the evidence-based OSSD and Portsmouth choices, the expert question (4/5).
+- **What cost him:** "$290k revenue at a 35% margin"; volunteering the PhD; the rate collapsing on the mock call; scripted delivery.
+- All of these are fixed in the update file and the knowledge pack.
+
+**Still open [❓]:**
+- BCG stage (two words)
+- one Lagos facelifter figure (15 or 20)
+- Caplimo hours (say only what's literally true)
+- confirm the details of the new drive and adaptability stories
+- Uninn example
+- what he did at the paint event
