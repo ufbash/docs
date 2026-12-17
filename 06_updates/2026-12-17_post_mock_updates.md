@@ -102,3 +102,21 @@ Where anything here conflicts with `01_script/v3/`, this file wins.
 - **Keep it honest:** say "aiming for a competitive standard", not "competitive in 12 sports". Today you've had one swimming lesson.
 - **Don't list all 12.** Three or four examples is enough; let them ask.
 - **This replaces the G2 sport line.** Keep the CCTV project and the community event as the other two "interesting" points.
+
+---
+
+## 6. Changes Bashir asked for (17 Dec, 16:47). These replace the earlier value stories.
+- **Detail level:** the Quizlet cards now carry FULL spoken answers. Bashir writes his own anchor points while he practises.
+  - **Set 1 (40 cards):** https://quizlet.com/gb/1249138383/
+  - **Set 2 (26 cards):** company, role, method, Kai. See the Quizlet links in the chat.
+- **Swimming:** the first lesson is **Friday, after the interview**. On the day, say "my first lesson is this week".
+- **Drive (NEW):** a First while running Caplimo remotely across three countries. Overnight US auctions; shipping and customs coordinated with the co-founders; USD/EUR/NGN; a countdown tracker in his own tool. Now an MSc alongside a full-time Tesco role (20–30 vacancies a day). Backups: the 60-firm outreach; 12 sports in 12 months.
+- **Adaptability (NEW):** moving to the UK at 17, he couldn't do hands-on facelifts in Abuja, so he reinvented Caplimo as a remote import brokerage. He sourced from US auctions and German dealers while the co-founders ran logistics and customs on the ground. He learned auction rules, ST-8B paperwork and the 51.47% CIF duty across three time zones. Backup: the press-release flip in the case study.
+- **Humility (NEW):** the Goldman Sachs feedback. Senior stakeholders said investors care about traceability, not precision, so he rebuilt the evaluation (18 comparisons graded A/B/C), which earned a Distinction and a referral. Backups: asking Daniel for feedback; learning to swim as an adult.
+- **AI (NEW, with CCTV):**
+  - The pricing tool, built with AI coding tools, with the confirmed-sale rule.
+  - AI summaries in the case study, every profile verified by him.
+  - The home cameras in Abuja: his own software on top of the existing recorder, to recognise household members and alert on unfamiliar people, run from the UK with the installer as his hands on site.
+  - Framed as a personal project in progress, not a business.
+- **Strengths:** "Driven" now uses recent proof (the First while running Caplimo, the MSc plus Tesco, 12 sports). The 20-revisions first-customer story stays ONLY in the origin answers ("ignore the CV", "how Caplimo started").
+- **[❓] Still to confirm:** every detail of the new Drive and Adaptability stories is literally true; one Lagos facelifter figure (15 or 20); BCG stage; Caplimo hours.
