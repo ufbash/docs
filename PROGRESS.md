@@ -1,5 +1,5 @@
 # PROGRESS: where work stands (read this first)
-*Last updated: Tue 15 Dec 2026, ~10:20. All v3 parts (K, L, M, A–D, E–F, G–J) are done. Remaining: the GitHub push, Bashir’s ❓ answers, and the focused version (only when Bashir asks).
+*Last updated: Thu 17 Dec 2026. Interview moved to FRIDAY 18 Dec with Kai Schewe (confirmed). READ `06_updates/2026-12-17_post_mock_updates.md` FIRST: it overrides v3 where they conflict.*
 
 ## Repo layout
 | Folder | What's in it | Status |
