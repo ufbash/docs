@@ -120,3 +120,19 @@ Where anything here conflicts with `01_script/v3/`, this file wins.
   - Framed as a personal project in progress, not a business.
 - **Strengths:** "Driven" now uses recent proof (the First while running Caplimo, the MSc plus Tesco, 12 sports). The 20-revisions first-customer story stays ONLY in the origin answers ("ignore the CV", "how Caplimo started").
 - **[❓] Still to confirm:** every detail of the new Drive and Adaptability stories is literally true; one Lagos facelifter figure (15 or 20); BCG stage; Caplimo hours.
+
+---
+
+## 7. Bashir's 17 Dec notes: what was integrated (into `07_recall_studio/Kai_Final_Knowledge_Pack.md`)
+- **Defining experience → Q3 (added).** Growing up in Nigeria: nothing is handed to you; make the most of every opportunity. The UK observation was **reworded so it doesn't judge UK nationals or people who skip university.** The interviewer may be European, and it could read as looking down on people.
+- **Why not hire → Q36 (now his competitiveness answer).** "Envy" was removed (don't plant a negative word). The answer adds how he handles it: compete with his own last month, share what works. The founder-risk answer stays as the backup and in Q13.
+- **The AI question → Q64, split into two parts** (how AI is changing the day now → the agentic future and what to master first), plus three ready follow-up lines depending on Kai's answer.
+- **"Shifting to where?" → Q57 (added), from AGBI, July 2026:**
+  - Strategy → implementation, restructuring and project delivery
+  - Cybersecurity and defence are creating work
+  - ROI scrutiny
+  - Still forecast to grow ~9%
+  - Plus investors and corporates going direct
+  - Q20 and Q56 were updated to match.
+- **The why-AlphaSights opener → Q19.** Paraphrased: "What draws me first is the mission itself: helping clients get to knowledge that isn't written down anywhere. Every brief is a new puzzle in a new industry…"
+- **Mock calls → `07_recall_studio/Mock_Calls_Roleplay.md`** (the expert call plus a client brief call, built on the 15 Dec mock's mistakes).
