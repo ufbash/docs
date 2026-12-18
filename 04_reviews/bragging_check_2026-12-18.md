@@ -31,3 +31,9 @@
 - **Aramide:** in Why Dubai (Q20), as written. If Why Dubai has already been asked, use her in the coaching question (Q64 spare) instead: "Aramide mentioned…".
 - **Both, if asked how you researched AlphaSights:** "I didn't want to rely on the website, so I spoke to people inside: Angel in Hong Kong and Aramide in your Dubai team."
 - **Never:** pass on anything they told you about the interview format or the interviewers.
+
+## Applied to the knowledge pack (18 Dec, 01:40), following Bashir's rule: keep numbers where they're essential, cut them where they sound like bragging
+- **Kept where essential:** the First and Caplimo's scale in the intro; $290k/51.47% in "how a deal makes money"; Distinction and the referral in the GS answer; Tesco numbers in the Tesco answer; the First as the outcome of the drive story.
+- **Cut or softened:** Distinction and the Tesco numbers from the intro; the First from "defining experience" and "strengths"; the MSc/Tesco add-on from "drive"; 51.47% and the end-numbers from "adaptability" and "results"; Distinction and the referral from "humility".
+- **Changed:** the share-register answer now says "we", with no blame; the competitiveness weakness now needs ONE real misfire moment [❓] and drops "they'd see it for what it is".
+- **Aramide (Q20)** now uses Bashir's own 15 Nov account of what she said: "a really inclusive place, the people she's met are really kind, and there's a younger crowd". She said he could mention her. Bashir's earlier note also recorded "diverse" and "close-knit". **Angel** was added to Q5.

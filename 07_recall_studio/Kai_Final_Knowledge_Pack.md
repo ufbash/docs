@@ -41,7 +41,9 @@
    - Regent: top 10%. OSSD: 70%. Portsmouth: a First. GS project: Distinction.
    - Round 1 alternative: real estate asset and wealth management. Live process now: BCG Lagos.
    - Changed since school: "calmer and more confident".
-6. **One story per question.** A number in every story. End with the link to AlphaSights.
+6. **One story per question.** End with the link to AlphaSights.
+7. **Say each number once in the hour.** Use $290k/28 projects, a First, Distinction, 51.47% and the Tesco figures where they're essential (the intro, how a deal works, the GS project, Tesco). Anywhere else, if already said, use "as I mentioned". Don't recite achievements to close an answer.
+8. **Start with the problem, credit others by name (Ahmed, Fahad, the GS directors), say "we" for team efforts, end on a lesson.**
 
 ## Mastery Pass Threshold
 70%
@@ -51,11 +53,11 @@
 ## Questions
 
 ### Q1. Tell me about yourself.
-**Reference Answer:** "I'm finishing an MSc in FinTech at Warwick, after a First in Economics, Finance and Banking at Portsmouth. Alongside my studies I co-founded Caplimo, a vehicle import business in Nigeria: 28 projects, over $290,000 worth of vehicles, from US auctions through to customs in Nigeria, and I built our own pricing tool to do it faster. I did an industry project for Goldman Sachs Asset Management's real estate team, graded Distinction, and until this month I was at Tesco's recruitment hub, handling 20 to 30 vacancies a day across about five stores. The thread through all of it: I find the right source quickly for someone who has to make a decision, and I own the result. That's the Associate role."
+**Reference Answer:** "I'm finishing an MSc in FinTech at Warwick, after a First in Economics, Finance and Banking at Portsmouth. Alongside my studies I co-founded Caplimo, a vehicle import business in Nigeria: 28 projects, over $290,000 worth of vehicles, from US auctions through to customs in Nigeria, and I built our own pricing tool to do it faster. I did an industry project for Goldman Sachs Asset Management's real estate team, and until this month I was at Tesco's recruitment hub, taking briefs from hiring managers and filling store vacancies. The thread through all of it: I find the right source quickly for someone who has to make a decision, and I own the result. That's the Associate role."
 **Key Points:**
 - MSc FinTech at Warwick; a First in Economics, Finance and Banking at Portsmouth
 - Caplimo: 28 projects, over $290,000 WORTH OF VEHICLES (not revenue)
-- The GS Asset Management real estate project (Distinction); Tesco, 20–30 vacancies a day (past tense)
+- The GS Asset Management real estate project; Tesco recruitment hub (past tense). Save Distinction and the Tesco numbers for when they ask
 - The thread: the right source, quickly, for someone making a decision; own the result
 
 ### Q2. Ignore the CV. Who are you?
@@ -68,12 +70,12 @@
 **Likely follow-up:** "What does your father do?" → "He's a businessman, a consultant and developer. As a child I just saw him run everything himself and make it pay."
 
 ### Q3. What was your defining experience? / What shaped you?
-**Reference Answer:** "Growing up in Nigeria. It taught me that nothing is handed to you: you earn it, so you make the most of every opportunity you get. That became even clearer when I moved to the UK at 17. I saw how much opportunity is available, and how easy it is to take it for granted when it's always been there. For me it was the opposite: because I grew up seeing how hard opportunities are to come by, I put everything into each one. That's why I got a First while running a business, and it's how I'd approach this role."
+**Reference Answer:** "Growing up in Nigeria. It taught me that nothing is handed to you: you earn it, so you make the most of every opportunity you get. That became even clearer when I moved to the UK at 17. I saw how much opportunity is available, and how easy it is to take it for granted when it's always been there. For me it was the opposite: because I grew up seeing how hard opportunities are to come by, I put everything into each one, and that's exactly how I'd approach this role."
 **Key Points:**
 - Growing up in Nigeria: nothing is handed to you; you earn it
 - Make the most of every opportunity
 - Moving to the UK at 17 made it clearer, without judging anyone
-- The proof: a First while running Caplimo; the same approach to this role
+- End on the attitude (put everything into each opportunity), not on achievements
 **Watch out:** don't criticise UK nationals or people who don't go to university. Keep it about your own appreciation of opportunity.
 
 ### Q4. What pushed you towards business?
@@ -85,7 +87,7 @@
 **Likely follow-up:** "Why not join your father's business?" → "He made a point of not handing us things. Even as my first customer, he made me earn it."
 
 ### Q5. Tell me about secondary school: the environment, how competitive it was, your results. Why did you move, and how did you catch up?
-**Reference Answer:** "Two very different schools. At Premier it was disciplined, and subjects like business, social studies and civics came naturally, so honestly I coasted. In Year 10 I moved to Regent, about the number two Cambridge international school in Nigeria, where even the minimum standard was above the top of my old school, and for the first few weeks I struggled. What changed it was asking for help: I took extra accounting lessons after school with the top student in our year, after about 90% had dropped accounting, and I was the only male non-boarder staying back. By mid-term I'd caught up to the top 10% of my year, and I graduated with the award for the best academic comeback. It taught me that coasting stops working the moment the bar goes up. As for why I moved: honestly, it was my father's decision, but my sister and I prompted it. My two older siblings did Premier from nursery to graduation, and we wanted a higher level for ourselves."
+**Reference Answer:** "Two very different schools. At Premier it was disciplined, and subjects like business, social studies and civics came naturally, so honestly I coasted. In Year 10 I moved to Regent, about the number two Cambridge international school in Nigeria, where even the minimum standard was above the top of my old school, and for the first few weeks I struggled. What changed it was asking for help: I took extra accounting lessons after school with the top student in our year, after about 90% had dropped accounting, and I was the only male non-boarder staying back. By mid-term I'd caught up to the top 10% of my year, and I graduated with the award for the best academic comeback. It taught me that coasting stops working the moment the bar goes up. As for why I moved: honestly, it was my father's decision, but my sister and I prompted it. My two older siblings did Premier from nursery to graduation, and we wanted a higher level for ourselves. And one of my seniors from Regent, Angel, is now at AlphaSights in Hong Kong, which is partly how I first got curious about the firm."
 **Key Points:**
 - Premier: came easily, I coasted
 - Regent (about #2 Cambridge international school in Nigeria): a much higher bar; struggled at first
@@ -207,11 +209,11 @@
 **Likely follow-up:** "Why us over GLG or Guidepoint?" → "Speed and custom recruiting for every brief, not names pulled from a database, plus Associates owning clients directly."
 
 ### Q20. Why Dubai, and why the UAE over the UK?
-**Reference Answer:** "Three things. First, it's where big regional decisions are being made: Gulf sovereign wealth funds hold around 4.9 trillion dollars, and investors and corporates need fast, targeted insight. Even with Saudi tightening consulting spend, that demand is shifting, not disappearing: away from high-level strategy towards implementation, restructuring and project delivery, and towards investors and corporates who come to expert networks directly. Second, the office: Aramide, a fellow Warwick graduate in your Dubai team, told me it's inclusive, kind and young. Third, fit: I speak Arabic and English, I'm at home culturally, and a Middle East and Africa remit suits my Nigerian background."
+**Reference Answer:** "Three things. First, it's where big regional decisions are being made: Gulf sovereign wealth funds hold around 4.9 trillion dollars, and investors and corporates need fast, targeted insight. Even with Saudi tightening consulting spend, that demand is shifting, not disappearing: away from high-level strategy towards implementation, restructuring and project delivery, and towards investors and corporates who come to expert networks directly. Second, the office: I spoke to Aramide, a fellow Warwick graduate in your Dubai team, and she told me it's a really inclusive place, the people she's met are really kind, and there's a younger crowd. Third, fit: I speak Arabic and English, I'm at home culturally, and a Middle East and Africa remit suits my Nigerian background."
 **Key Points:**
 - The capital and decisions are here (SWFs ~$4.9 trillion)
 - "Shifting, not disappearing": strategy → implementation, restructuring, delivery; clients going direct
-- The office: inclusive, kind, young (Aramide)
+- The office (Aramide, who said I could mention her): a really inclusive place, really kind people, a younger crowd
 - Fit: Arabic and English, culturally at home, an MEA remit plus a Nigerian background
 **Watch out:** no religion.
 
@@ -246,16 +248,16 @@
 - Never volunteer it
 
 ### Q25. Value: Drive. Tell me about a time you set an ambitious goal and achieved it.
-**Reference Answer:** "I set myself the goal of a First while running a business across three countries, and I got both. From 2022 I studied full-time at Portsmouth while running Caplimo remotely: bidding on US auctions that often closed overnight UK time, coordinating shipping and Nigerian customs with my co-founders, and managing payments in dollars, euros and naira. I built a countdown tracker into my own tool so no auction slipped, and I protected my study time around it. I graduated with a First, Caplimo kept delivering, and I've done the same with my MSc alongside a full-time role at Tesco handling 20 to 30 vacancies a day. This job is the same: several projects at once, deadlines that don't move, and targets that are yours."
+**Reference Answer:** "The hardest stretch I've pushed through was my degree. I set myself the goal of a First while running a business across three countries. From 2022 I studied full-time at Portsmouth while running Caplimo remotely: bidding on US auctions that often closed overnight UK time, coordinating shipping and Nigerian customs with my co-founders, and managing payments in dollars, euros and naira. I built a countdown tracker into my own tool so no auction slipped, and I protected my study time around it. There were weeks where an auction closed the night before an exam. I graduated with a First, and Caplimo kept delivering, thanks largely to Ahmed and Fahad on the ground. This job is the same: several projects at once, deadlines that don't move, and targets that are yours."
 **Key Points:**
 - Headline: a First while running a business across three countries
 - Overnight US auctions, shipping and customs, three currencies; a countdown tracker
-- The result: a First; Caplimo kept delivering; MSc plus full-time Tesco
+- Lead with the difficulty (overnight auctions vs exams); the result is a First; credit Ahmed and Fahad
 - The link: parallel projects, fixed deadlines, your own targets
 **Backups:** the 60-firm outreach after zero interviews; 12 sports in 12 months.
 
 ### Q26. Value: Results-orientation. Give me an example of focusing on outcomes.
-**Reference Answer:** "At Caplimo I owned client outcomes from auction to delivery: 28 projects, over $290,000 worth of vehicles. A client gives us a budget, a model and a deadline. What mattered was the client's outcome, not winning the auction. I'd vet each car on damage, run-and-drive status, history and true recent sale prices, set a maximum bid in advance, and walk away if it went over. I'd rather lose a lot than overpay for a client. And I checked costs to the detail, for example verifying Nigerian duty at 51.47% of declared CIF, so clients knew the true landed cost. That's BREAD: understand the brief, source, vet, deliver fast."
+**Reference Answer:** "At Caplimo I owned client outcomes from auction to delivery [say '28 projects, over $290,000 worth of vehicles' only if you haven't already]. A client gives us a budget, a model and a deadline. What mattered was the client's outcome, not winning the auction. I'd vet each car on damage, run-and-drive status, history and true recent sale prices, set a maximum bid in advance, and walk away if it went over. I'd rather lose a lot than overpay for a client. And I checked costs to the detail, verifying the Nigerian duty myself, so clients knew the true landed cost. That's BREAD: understand the brief, source, vet, deliver fast."
 **Key Points:**
 - Owned outcomes end to end: 28 projects, $290k+ worth of vehicles
 - The client's outcome over winning: maximum bid in advance, walk away
@@ -263,21 +265,21 @@
 - The link to BREAD
 
 ### Q27. Value: Adaptability. Tell me about a time you had to adapt fast.
-**Reference Answer:** "When I moved to the UK at 17, I couldn't run hands-on facelifts in Abuja any more, so I reinvented Caplimo as a remote import brokerage. Instead of pausing the business, I changed the model. I started sourcing cars from US auctions from my laptop, while my co-founders handled shipping, customs and work on the ground. That meant learning a whole new system fast: US auction rules, export paperwork like the Kansas ST-8B sales-tax refund, shipping lines, and Nigerian duty, which I verified at 51.47% of declared CIF, all across UK, US and Nigerian time zones while starting my degree. Caplimo grew from facelifts into imports and restorations: 28 projects, over $290,000 worth of vehicles. Every brief here is a new industry; you adapt fast or you don't deliver."
+**Reference Answer:** "When I moved to the UK at 17, I couldn't run hands-on facelifts in Abuja any more, so I reinvented Caplimo as a remote import brokerage. Instead of pausing the business, I changed the model. I started sourcing cars from US auctions from my laptop, while my co-founders on the ground made it work: shipping, customs and handover. I had to learn a whole new system fast: US auction rules, export paperwork, shipping lines and Nigerian duty, across UK, US and Nigerian time zones while starting my degree. It worked: Caplimo grew from facelifts into imports and restorations. Every brief here is a new industry; you adapt fast or you don't deliver."
 **Key Points:**
 - Headline: moved to the UK at 17 → reinvented Caplimo as a remote import brokerage
-- Learned auctions, ST-8B, shipping and the 51.47% duty across three time zones
-- The result: facelifts → imports and restorations; 28 projects, $290k+
+- Learned auctions, export paperwork, shipping and duty across three time zones; credit the co-founders
+- The result: facelifts → imports and restorations (numbers only if not already said)
 - The link: a new industry with every brief
 **Backup:** the case-study press-release flip (26 → 2).
 
 ### Q28. Value: Humility. Tell me about a time you received tough feedback.
-**Reference Answer:** "On my Goldman Sachs project, senior stakeholders told me I was measuring the wrong thing, and I rebuilt my work around their feedback. I'd built a system to compare the Tokyo and Seoul housing markets and I was proud of how precise the outputs were. At the check-ins, the Advisory Director, who sits on the real estate investment committee, and the Data Science Lead told me an investor cares first about whether they can trace and trust each number. I'd been focused on the technical build, but they were right. So I rebuilt my evaluation around source traceability, grading all 18 comparisons A, B or C on how reliable and comparable the sources were. It was graded Distinction, and the Advisory Director referred me to GS recruiting. It's AlphaSights' business too: where information comes from matters."
+**Reference Answer:** "On my Goldman Sachs project, senior stakeholders told me I was measuring the wrong thing, and I rebuilt my work around their feedback. I'd built a system to compare the Tokyo and Seoul housing markets and I was proud of how precise the outputs were. At the check-ins, the Advisory Director, who sits on the real estate investment committee, and the Data Science Lead told me an investor cares first about whether they can trace and trust each number. I'd been focused on the technical build, but they were right. So I rebuilt my evaluation around source traceability, grading each comparison on how reliable and comparable the sources were. They were right, and the project was better for it. It's AlphaSights' business too: where information comes from matters."
 **Key Points:**
 - Headline: told I was measuring the wrong thing → rebuilt around the feedback
 - Precision vs traceability; admitted they were right
 - Rebuilt the evaluation: 18 comparisons graded A/B/C
-- Distinction plus a referral; the link to source quality at AlphaSights
+- Stop at the rebuild (Distinction and the referral live in Q16); the link to source quality at AlphaSights
 **Backups:** asking Daniel for feedback after the case round; learning to swim as an adult, starting from zero.
 
 ### Q29. Value: Empathy. Tell me about understanding someone else's needs.
@@ -339,20 +341,20 @@
 - A regional bridge: Nigerian, Hausa, UK-educated, Arabic and English
 
 ### Q36. Why shouldn't we hire you?
-**Reference Answer:** "Honestly, my competitiveness. Wherever I am, I want to be the best and keep improving. In a close-knit team like yours, where everyone's numbers are visible every day, the risk is that it could come across as being about me rather than the team. How I handle it: I compete with my own last month, not with colleagues, and I share what works, like a sourcing route that finds the right expert, so the whole board goes up. And I think the people who do well here are just as driven, so they'd see it for what it is: a way to hit my targets, nothing personal."
+**Reference Answer:** "Honestly, my competitiveness. Wherever I am, I want to be the best and keep improving. In a close-knit team like yours, where everyone's numbers are visible every day, the risk is that it could come across as being about me rather than the team. [❓ One real moment it misfired, in one sentence.] How I handle it now: I compete with my own last month, not with colleagues, and I share what works, like a sourcing route that finds the right expert, so the whole board goes up."
 **Key Points:**
 - Competitiveness: always wanting to be the best
 - The risk: in a tight team with visible numbers, it could look like it's about me
 - Handling it: compete with my own last month; share what works
-- Driven colleagues will see it's about targets, nothing personal
+- A real moment it misfired (makes it honest, not a humblebrag)
 **Watch out:** don't use the word "envy". **Backup** (if asked whether Caplimo is a risk): it's handed over, adviser only from May 2027, full-time here.
 
 ### Q37. What are your three strengths? / Describe yourself in three words.
-**Reference Answer:** "Resourceful, driven and curious. Resourceful: when the obvious route fails, I find another. In my case study I flipped from LinkedIn to vendor press releases to find a buyer, and I build my own tools with AI when off-the-shelf ones don't fit. Driven: I got a First while running Caplimo remotely across three countries, did my MSc alongside a full-time role at Tesco, and right now I'm doing twelve sports in twelve months. Curious: I want to know how things actually work. I worked out that GCC-spec cars from Dubai suit Nigerian conditions better than European ones, and I verified the 51.47% duty myself rather than trusting a quote. This job gives me a new industry every week."
+**Reference Answer:** "Resourceful, driven and curious. Resourceful: when the obvious route fails, I find another. In my case study I flipped from LinkedIn to vendor press releases to find a buyer, and I build my own tools with AI when off-the-shelf ones don't fit. Driven: I ran Caplimo remotely across three countries all the way through my degree. Curious: I want to know how things actually work. For example, I worked out that GCC-spec cars from Dubai suit Nigerian conditions better than European ones. This job gives me a new industry every week."
 **Key Points:**
 - Resourceful: the press-release flip; building my own AI tools
-- Driven: a First plus Caplimo; MSc plus Tesco; 12 sports in 12 months
-- Curious: GCC-spec cars for Nigeria; verified the duty myself
+- Driven: ran Caplimo remotely through my degree (ONE example)
+- Curious: GCC-spec cars for Nigeria (ONE example)
 - The link: a new industry every week
 
 ### Q38. What will be the hardest part of this job for you? / How do you handle rejection?
@@ -388,7 +390,7 @@
 - With a manager: reason once, then commit
 
 ### Q42. Tell me about a time you spotted a risk early.
-**Reference Answer:** "When I audited Caplimo's set-up against our founders' agreement, I found the share register had been filed as 40/30/30 instead of the equal thirds we'd agreed, and we had no corporate bank account. I built a five-phase restructuring plan, named the four things blocking us (the bank account, the register correction, a software licence and staff logins), and the equal split was documented in December 2025."
+**Reference Answer:** "As Caplimo grew, I offered to audit our set-up against what the three of us had originally agreed. We found the share register had been filed as 40/30/30 instead of equal thirds, and that we had no corporate bank account. Nobody had done anything wrong; we'd just grown faster than our paperwork. So we put together a five-phase plan, named the four things blocking us (the bank account, the register correction, a software licence and staff logins), and the equal split was documented in December 2025."
 **Key Points:**
 - An audit against the founders' agreement
 - Register filed 40/30/30 vs equal thirds; no corporate bank account
